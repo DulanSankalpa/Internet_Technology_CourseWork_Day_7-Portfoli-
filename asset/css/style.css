@@ -1,0 +1,107 @@
+.mainimage{
+    background-image: url(/asset/image/main.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    
+    height: 700px;
+    margin-bottom: 20px;
+    
+}
+.nav{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 10px 60px;
+    padding: sticky;
+    gap: 20px;
+}
+.nav1{
+    font-size: 18px;
+    font-family: "nav4";
+    color: white;
+    text-decoration: none;
+    text-decoration-line: none;
+    
+    
+}
+@font-face {
+    font-family: "nav1" ;
+    src: url(/asset/font/BBH_Sans_Bartle/BBHSansBartle-Regular.ttf);
+}
+@font-face {
+    font-family: "nav2";
+    src: url(/asset/font/BBH_Sans_Hegarty/BBHSansHegarty-Regular.ttf);
+}
+@font-face {
+    font-family: "nav3";
+    src: url(/asset/font/Noto_Serif/NotoSerif-Italic-VariableFont_wdth\,wght.ttf);
+}
+@font-face {
+    font-family: "nav4";
+    src: url(/asset/font/Noto_Serif/NotoSerif-VariableFont_wdth\,wght.ttf);
+}
+body{
+    background-color: rgb(238, 238, 238);
+    margin: 0px;
+}
+.notis{
+    padding-left: 20px;
+}
+.footer{
+    margin-bottom: 0px;
+}
+.footer_font{
+    color: white;
+}
+
+
+
+
+/* /////////////////////////////////////////////// */
+
+.background{
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    backdrop-filter: blur(5px);
+}
+.box1{
+    background: rgba(255, 255, 255, 0.18);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    padding: 40px 50px;
+    border-radius: 15px;
+    text-align: center;
+}
+.box1 h1{
+    margin-bottom: 20px;
+    font-family: "nav4";
+    font-weight: 200px;
+}
+label{
+    display: block;
+  text-align: left;
+  margin: 10px 0 5px;
+  font-weight: 500;
+}
+.form-controll{
+  width: 100%;
+  padding: 10px 12px;
+  border-radius: 8px;
+  border: none;
+  outline: none;
+  background-color: rgba(255,255,255,0.8);
+  margin-bottom: 15px;
+  font-size: 14px;
+}
+.login_btn {
+  width: 100%;
+  padding: 10px;
+  border: none;
+  border-radius: 8px;
+  background-color: #0078ff;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s;
+}
